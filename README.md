@@ -24,7 +24,7 @@ Lideré la migración de la historia clínica del **Hospital Regional de Cañete
 
 #### Proyectos
 
-- **HUARCO WEB (SIHCE):** historia clínica electrónica de un hospital regional. Integraciones con RENIEC, SIS y Firma Perú. *(privado)*
+- **HUARCO WEB (SIHCE):** historia clínica electrónica de un hospital regional. Integraciones con **firma digital (Firma Perú)**, RENIEC y SIS. *(privado)*
 - **Sistema para restaurante:** web + PWA con 58 endpoints, avisos en tiempo real y carta con QR. *(privado, cliente)*
 - **Liquidación y facturación hospitalaria:** auditoría de consumos y cierre de cuentas trazable. *(privado)*
 - **[biotecag2](https://github.com/alonsogg03/biotecag2):** mi tesis. Detecta resistencia a carbapenémicos en *Klebsiella pneumoniae* a partir de una secuencia FASTA (393/393 alelos, 0 falsos positivos).
